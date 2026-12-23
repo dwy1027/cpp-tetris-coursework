@@ -1,4 +1,37 @@
+# C++ build outputs
 build/
+bin/
+out/
+Debug/
+Release/
+x64/
 *.o
+*.obj
 *.exe
-__pycache__/
+*.out
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# OS files
+.DS_Store
+Thumbs.db
